@@ -59,7 +59,7 @@ Each successive layer depends on the previous layer to function. The list below 
 # License
 Copyright © 2020-2021 Terminus Studio
 
-Licensed under the MIT license, see [LICENSE.md](https://github.com/TerminusStudio/ezDB/blob/dev/License.md) for details.
+Licensed under the MIT license, see [LICENSE.md](https://github.com/TerminusStudio/ezDB/blob/dev/LICENSE.md) for details.
 
 [ico-version]: https://img.shields.io/packagist/v/TerminusStudio/ez-db.svg?style=flat-square
 [ico-license]: https://img.shields.io/badge/license-MIT-brightgreen.svg?style=flat-square
